@@ -1,0 +1,64 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+#header {
+  text-align: center;
+  color: #4CAF50;
+}
+
+#alumniList li {
+  margin: 5px;
+  padding: 5px;
+}
+
+.featured {
+  font-weight: bold;
+  background-color: yellow;
+}
+
+.gallery {
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 150px;
+  margin: 10px;
+  cursor: pointer;
+  border: 2px solid #ccc;
+  transition: all 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.1);
+  border-color: #4CAF50;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; 
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+  background: white;
+  width: 60%;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.modal-content img {
+  width: 100%;
+}
+
+.close {
+  float: right;
+  font-size: 28px;
+  cursor: pointer;
+}
